@@ -1,0 +1,10 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="AutomationAssignmentSuite" verbose="1" parallel="false">
+  <test name="UI_and_API_Tests">
+    <classes>
+      <class name="com.example.tests.MessageBoxFlowTest"/>
+      <class name="com.example.tests.FormUploadFlowTest"/>
+      <class name="com.example.tests.LearningInstanceApiTest"/>
+    </classes>
+  </test>
+</suite>

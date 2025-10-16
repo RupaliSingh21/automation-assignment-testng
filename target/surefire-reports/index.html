@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+
+<html>
+  <head>
+  <meta charset='utf-8'>
+  <title>TestNG reports</title>
+
+    <link type="text/css" href="testng-reports1.css" rel="stylesheet" id="ultra" />
+    <link type="text/css" href="testng-reports.css" rel="stylesheet" id="retro" disabled="false"/>
+    <script type="text/javascript" src="jquery-3.6.0.min.js"></script>
+    <script type="text/javascript" src="testng-reports.js"></script>
+    <script type="text/javascript" src="https://www.google.com/jsapi"></script>
+    <script type='text/javascript'>
+      google.load('visualization', '1', {packages:['table']});
+      google.setOnLoadCallback(drawTable);
+      var suiteTableInitFunctions = new Array();
+      var suiteTableData = new Array();
+    </script>
+    <!--
+      <script type="text/javascript" src="jquery-ui/js/jquery-ui-1.8.16.custom.min.js"></script>
+     -->
+  </head>
+
+  <body>    <div class="top-banner-root">
+      <span class="top-banner-title-font">Test results</span>
+      <button id="button" class="button">Switch Retro Theme</button> <!-- button -->
+      <br/>
+      <span class="top-banner-font-1">1 suite, 2 failed tests</span>
+    </div> <!-- top-banner-root -->
+    <div class="navigator-root">
+      <div class="navigator-suite-header">
+        <span>All suites</span>
+        <a href="#" title="Collapse/expand all the suites" class="collapse-all-link">
+          <img src="collapseall.gif" class="collapse-all-icon">
+          </img> <!-- collapse-all-icon -->
+        </a> <!-- collapse-all-link -->
+      </div> <!-- navigator-suite-header -->
+      <div class="suite">
+        <div class="rounded-window">
+          <div class="suite-header light-rounded-window-top">
+            <a href="#" panel-name="suite-AutomationAssignmentSuite" class="navigator-link">
+              <span class="suite-name border-failed">AutomationAssignmentSuite</span>
+            </a> <!-- navigator-link -->
+          </div> <!-- suite-header light-rounded-window-top -->
+          <div class="navigator-suite-content">
+            <div class="suite-section-title">
+              <span>Info</span>
+            </div> <!-- suite-section-title -->
+            <div class="suite-section-content">
+              <ul>
+                <li>
+                  <a href="#" panel-name="test-xml-AutomationAssignmentSuite" class="navigator-link ">
+                    <span>testng.xml</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="testlist-AutomationAssignmentSuite" class="navigator-link ">
+                    <span class="test-stats">1 test</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="group-AutomationAssignmentSuite" class="navigator-link ">
+                    <span>0 groups</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="times-AutomationAssignmentSuite" class="navigator-link ">
+                    <span>Times</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="reporter-AutomationAssignmentSuite" class="navigator-link ">
+                    <span>Reporter output</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="ignored-methods-AutomationAssignmentSuite" class="navigator-link ">
+                    <span>Ignored methods</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="chronological-AutomationAssignmentSuite" class="navigator-link ">
+                    <span>Chronological view</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+              </ul>
+            </div> <!-- suite-section-content -->
+            <div class="result-section">
+              <div class="suite-section-title">
+                <span>Results</span>
+              </div> <!-- suite-section-title -->
+              <div class="suite-section-content">
+                <ul>
+                  <li>
+                    <span class="method-stats">3 methods, 2 failed,   1 passed</span>
+                  </li>
+                  <li>
+                    <span class="method-list-title failed">Failed methods</span>
+                    <span class="show-or-hide-methods failed">
+                      <a href="#" panel-name="suite-AutomationAssignmentSuite" class="hide-methods failed suite-AutomationAssignmentSuite"> (hide)</a> <!-- hide-methods failed suite-AutomationAssignmentSuite -->
+                      <a href="#" panel-name="suite-AutomationAssignmentSuite" class="show-methods failed suite-AutomationAssignmentSuite"> (show)</a> <!-- show-methods failed suite-AutomationAssignmentSuite -->
+                    </span>
+                    <div class="method-list-content failed suite-AutomationAssignmentSuite">
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-AutomationAssignmentSuite" title="com.example.tests.LearningInstanceApiTest" class="method navigator-link" hash-for-method="createLearningInstanceAndValidate">createLearningInstanceAndValidate</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-AutomationAssignmentSuite" title="com.example.tests.FormUploadFlowTest" class="method navigator-link" hash-for-method="formWithUploadFlow">formWithUploadFlow</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content failed suite-AutomationAssignmentSuite -->
+                  </li>
+                  <li>
+                    <span class="method-list-title passed">Passed methods</span>
+                    <span class="show-or-hide-methods passed">
+                      <a href="#" panel-name="suite-AutomationAssignmentSuite" class="hide-methods passed suite-AutomationAssignmentSuite"> (hide)</a> <!-- hide-methods passed suite-AutomationAssignmentSuite -->
+                      <a href="#" panel-name="suite-AutomationAssignmentSuite" class="show-methods passed suite-AutomationAssignmentSuite"> (show)</a> <!-- show-methods passed suite-AutomationAssignmentSuite -->
+                    </span>
+                    <div class="method-list-content passed suite-AutomationAssignmentSuite">
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-AutomationAssignmentSuite" title="com.example.tests.MessageBoxFlowTest" class="method navigator-link" hash-for-method="messageBoxFlow_CreateAndVerify">messageBoxFlow_CreateAndVerify</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content passed suite-AutomationAssignmentSuite -->
+                  </li>
+                </ul>
+              </div> <!-- suite-section-content -->
+            </div> <!-- result-section -->
+          </div> <!-- navigator-suite-content -->
+        </div> <!-- rounded-window -->
+      </div> <!-- suite -->
+    </div> <!-- navigator-root -->
+    <div class="wrapper">
+      <div class="main-panel-root">
+        <div panel-name="suite-AutomationAssignmentSuite" class="panel AutomationAssignmentSuite">
+          <div class="suite-AutomationAssignmentSuite-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">com.example.tests.LearningInstanceApiTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="createLearningInstanceAndValidate">
+                  </a> <!-- createLearningInstanceAndValidate -->
+                  <span class="method-name">createLearningInstanceAndValidate</span>
+                  <div class="stack-trace">java.lang.AssertionError: 
+Expected: is &lt;200&gt;
+     but: was &lt;401&gt;
+	at org.hamcrest.MatcherAssert.assertThat(MatcherAssert.java:20)
+	at org.hamcrest.MatcherAssert.assertThat(MatcherAssert.java:6)
+	at com.example.tests.LearningInstanceApiTest.createLearningInstanceAndValidate(LearningInstanceApiTest.java:25)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 29 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-AutomationAssignmentSuite-class-failed -->
+          <div class="suite-AutomationAssignmentSuite-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">com.example.tests.FormUploadFlowTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="formWithUploadFlow">
+                  </a> <!-- formWithUploadFlow -->
+                  <span class="method-name">formWithUploadFlow</span>
+                  <div class="stack-trace">com.microsoft.playwright.TimeoutError: Error {
+  message=&apos;Timeout 60000ms exceeded.
+=========================== logs ===========================
+navigating to &quot;https://demoqa.com/text-box&quot;, waiting until &quot;networkidle&quot;
+============================================================
+  name=&apos;TimeoutError
+  stack=&apos;TimeoutError: Timeout 60000ms exceeded.
+=========================== logs ===========================
+navigating to &quot;https://demoqa.com/text-box&quot;, waiting until &quot;networkidle&quot;
+============================================================
+    at ProgressController.run (/private/var/folders/2_/rhjbbh1s7g5_jxg9y_th88580000gn/T/playwright-java-15178787656569380321/package/lib/server/progress.js:88:26)
+    at Frame.goto (/private/var/folders/2_/rhjbbh1s7g5_jxg9y_th88580000gn/T/playwright-java-15178787656569380321/package/lib/server/frames.js:516:23)
+    at FrameDispatcher.goto (/private/var/folders/2_/rhjbbh1s7g5_jxg9y_th88580000gn/T/playwright-java-15178787656569380321/package/lib/server/dispatchers/frameDispatcher.js:78:119)
+    at DispatcherConnection.dispatch (/private/var/folders/2_/rhjbbh1s7g5_jxg9y_th88580000gn/T/playwright-java-15178787656569380321/package/lib/server/dispatchers/dispatcher.js:313:46)
+}
+	at com.microsoft.playwright.impl.WaitableResult.get(WaitableResult.java:52)
+	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:111)
+	at com.microsoft.playwright.impl.Connection.sendMessage(Connection.java:126)
+	at com.microsoft.playwright.impl.ChannelOwner.sendMessage(ChannelOwner.java:102)
+	at com.microsoft.playwright.impl.FrameImpl.navigateImpl(FrameImpl.java:463)
+	at com.microsoft.playwright.impl.PageImpl.lambda$navigate$45(PageImpl.java:827)
+	at com.microsoft.playwright.impl.LoggingSupport.withLogging(LoggingSupport.java:47)
+	at com.microsoft.playwright.impl.ChannelOwner.withLogging(ChannelOwner.java:87)
+	at com.microsoft.playwright.impl.PageImpl.navigate(PageImpl.java:827)
+	at com.microsoft.playwright.impl.PageImpl.navigate(PageImpl.java:42)
+	at com.example.pages.TextBoxPage.navigate(TextBoxPage.java:30)
+	at com.example.tests.FormUploadFlowTest.formWithUploadFlow(FormUploadFlowTest.java:15)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+Caused by: com.microsoft.playwright.TimeoutError: Error {
+  message=&apos;Timeout 60000ms exceeded.
+=========================== logs ===========================
+navigating to &quot;https://demoqa.com/text-box&quot;, waiting until &quot;networkidle&quot;
+============================================================
+  name=&apos;TimeoutError
+  stack=&apos;TimeoutError: Timeout 60000ms exceeded.
+=========================== logs ===========================
+navigating to &quot;https://demoqa.com/text-box&quot;, waiting until &quot;networkidle&quot;
+============================================================
+    at ProgressController.run (/private/var/folders/2_/rhjbbh1s7g5_jxg9y_th88580000gn/T/playwright-java-15178787656569380321/package/lib/server/progress.js:88:26)
+    at Frame.goto (/private/var/folders/2_/rhjbbh1s7g5_jxg9y_th88580000gn/T/playwright-java-15178787656569380321/package/lib/server/frames.js:516:23)
+    at FrameDispatcher.goto (/private/var/folders/2_/rhjbbh1s7g5_jxg9y_th88580000gn/T/playwright-java-15178787656569380321/package/lib/server/dispatchers/frameDispatcher.js:78:119)
+    at DispatcherConnection.dispatch (/private/var/folders/2_/rhjbbh1s7g5_jxg9y_th88580000gn/T/playwright-java-15178787656569380321/package/lib/server/dispatchers/dispatcher.js:313:46)
+}
+	at com.microsoft.playwright.impl.Connection.dispatch(Connection.java:224)
+	at com.microsoft.playwright.impl.Connection.processOneMessage(Connection.java:206)
+	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:109)
+	... 40 more
+... Removed 29 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-AutomationAssignmentSuite-class-failed -->
+          <div class="suite-AutomationAssignmentSuite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.example.tests.MessageBoxFlowTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="messageBoxFlow_CreateAndVerify">
+                  </a> <!-- messageBoxFlow_CreateAndVerify -->
+                  <span class="method-name">messageBoxFlow_CreateAndVerify</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-AutomationAssignmentSuite-class-passed -->
+        </div> <!-- panel AutomationAssignmentSuite -->
+        <div panel-name="test-xml-AutomationAssignmentSuite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">/Users/ghritika/Desktop/untitled folder/HCL Tech/Ghritika/NewJourney/Eclipse/Automation Anywhere/automation-assignment-testng/testng.xml</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <pre>
+&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
+&lt;!DOCTYPE suite SYSTEM &quot;https://testng.org/testng-1.0.dtd&quot;&gt;
+&lt;suite name=&quot;AutomationAssignmentSuite&quot; guice-stage=&quot;DEVELOPMENT&quot; verbose=&quot;0&quot;&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;UI_and_API_Tests&quot; verbose=&quot;0&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;com.example.tests.MessageBoxFlowTest&quot;/&gt;
+      &lt;class name=&quot;com.example.tests.FormUploadFlowTest&quot;/&gt;
+      &lt;class name=&quot;com.example.tests.LearningInstanceApiTest&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- UI_and_API_Tests --&gt;
+&lt;/suite&gt; &lt;!-- AutomationAssignmentSuite --&gt;
+            </pre>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="testlist-AutomationAssignmentSuite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Tests for AutomationAssignmentSuite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <ul>
+              <li>
+                <span class="test-name">UI_and_API_Tests (3 classes)</span>
+              </li>
+            </ul>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="group-AutomationAssignmentSuite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Groups for AutomationAssignmentSuite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="times-AutomationAssignmentSuite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Times for AutomationAssignmentSuite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="times-div">
+              <script type="text/javascript">
+suiteTableInitFunctions.push('tableData_AutomationAssignmentSuite');
+function tableData_AutomationAssignmentSuite() {
+var data = new google.visualization.DataTable();
+data.addColumn('number', 'Number');
+data.addColumn('string', 'Method');
+data.addColumn('string', 'Class');
+data.addColumn('number', 'Time (ms)');
+data.addRows(3);
+data.setCell(0, 0, 0)
+data.setCell(0, 1, 'formWithUploadFlow')
+data.setCell(0, 2, 'com.example.tests.FormUploadFlowTest')
+data.setCell(0, 3, 60006);
+data.setCell(1, 0, 1)
+data.setCell(1, 1, 'messageBoxFlow_CreateAndVerify')
+data.setCell(1, 2, 'com.example.tests.MessageBoxFlowTest')
+data.setCell(1, 3, 14936);
+data.setCell(2, 0, 2)
+data.setCell(2, 1, 'createLearningInstanceAndValidate')
+data.setCell(2, 2, 'com.example.tests.LearningInstanceApiTest')
+data.setCell(2, 3, 1159);
+window.suiteTableData['AutomationAssignmentSuite']= { tableData: data, tableDiv: 'times-div-AutomationAssignmentSuite'}
+return data;
+}
+              </script>
+              <span class="suite-total-time">Total running time: 1 minutes</span>
+              <div id="times-div-AutomationAssignmentSuite">
+              </div> <!-- times-div-AutomationAssignmentSuite -->
+            </div> <!-- times-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="reporter-AutomationAssignmentSuite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Reporter output for AutomationAssignmentSuite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="ignored-methods-AutomationAssignmentSuite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">0 ignored methods</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="chronological-AutomationAssignmentSuite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Methods in chronological order</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.example.tests.MessageBoxFlowTest</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">0 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="test-method">
+                <span class="method-name">messageBoxFlow_CreateAndVerify</span>
+                <span class="method-start">2378 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-class after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">17315 ms</span>
+              </div> <!-- configuration-class after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.example.tests.FormUploadFlowTest</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">17442 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">formWithUploadFlow</span>
+                <span class="method-start">18361 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-class after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">78375 ms</span>
+              </div> <!-- configuration-class after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.example.tests.LearningInstanceApiTest</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">createLearningInstanceAndValidate</span>
+                <span class="method-start">78494 ms</span>
+              </div> <!-- test-method -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+      </div> <!-- main-panel-root -->
+    </div> <!-- wrapper -->
+  </body>
+<script type="text/javascript" src="testng-reports2.js"></script>
+</html>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [AutomationAssignmentSuite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="UI_and_API_Tests(failed)">
+    <classes>
+      <class name="com.example.tests.LearningInstanceApiTest">
+        <methods>
+          <include name="createLearningInstanceAndValidate"/>
+        </methods>
+      </class> <!-- com.example.tests.LearningInstanceApiTest -->
+      <class name="com.example.tests.MessageBoxFlowTest">
+        <methods>
+          <include name="tearDown"/>
+          <include name="messageBoxFlow_CreateAndVerify"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- com.example.tests.MessageBoxFlowTest -->
+    </classes>
+  </test> <!-- UI_and_API_Tests(failed) -->
+</suite> <!-- Failed suite [AutomationAssignmentSuite] -->
